@@ -40,7 +40,7 @@
     "name": "Strawberry Espresso",
     "category": "Espresso",
     "price": 13,
-    "desc": "Classic Espreso with milk as well as with Strawberry puree.",
+    "desc": "Classic Espresso with milk as well as with Strawberry puree.",
     "image": "hojicha.jpg",
     "available": true
   },
@@ -58,7 +58,7 @@
     "name": "Coconut Espresso Latte",
     "category": "Espresso",
     "price": 10,
-    "desc": "Classic esspresso shot with coconut milk.",
+    "desc": "Classic espresso shot with coconut milk.",
     "image": "hojicha.jpg",
     "available": true
   },
