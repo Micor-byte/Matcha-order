@@ -34,5 +34,59 @@
     "desc": "Fragrant roasted Japanese tea blended with creamy milk, delivering a smooth, comforting taste with warm roasted notes.",
     "image": "hojicha.jpg",
     "available": true
+  },
+   {
+    "id": 5,
+    "name": "Strawberry Espresso",
+    "category": "Espresso",
+    "price": 13,
+    "desc": "Classic Esspreso with milk as well as with Strawberry puree.",
+    "image": "hojicha.jpg",
+    "available": true
+  },
+   {
+    "id": 6,
+    "name": "Classic Esspresso Latte",
+    "category": "Esspresso",
+    "price": 10,
+    "desc": "Classic Espresso with milk.",
+    "image": "hojicha.jpg",
+    "available": true
+  }, 
+  {
+    "id": 7,
+    "name": "Coconut Espresso Latte",
+    "category": "Esspresso",
+    "price": 10,
+    "desc": "Classic esspresso shot with coconut milk.",
+    "image": "hojicha.jpg",
+    "available": true
+  },
+   {
+    "id": 8,
+    "name": "Americano",
+    "category": "Esspresso",
+    "price": 8,
+    "desc": "Classic espresso with plain water.",
+    "image": "hojicha.jpg",
+    "available": true
+  },
+   {
+    "id": 9,
+    "name": "Strawberry Soda",
+    "category": "Soda",
+    "price": 8,
+    "desc": "Strawberry puree with soda water.",
+    "image": "hojicha.jpg",
+    "available": true
+  },
+   {
+    "id": 10,
+    "name": "Strawberry Milk",
+    "category": "Milk",
+    "price": 8,
+    "desc": "Strawberry puree with milk.",
+    "image": "hojicha.jpg",
+    "available": true
   }
 ]
