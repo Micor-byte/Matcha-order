@@ -41,7 +41,7 @@
     "category": "Espresso",
     "price": 13,
     "desc": "Classic Espresso with milk as well as with Strawberry puree.",
-    "image": "hojicha.jpg",
+    "image": "se.jpeg",
     "available": true
   },
    {
@@ -77,7 +77,7 @@
     "category": "Soda",
     "price": 8,
     "desc": "Strawberry puree with soda water.",
-    "image": "hojicha.jpg",
+    "image": "sm.jpeg",
     "available": true
   },
    {
@@ -86,7 +86,7 @@
     "category": "Milk",
     "price": 8,
     "desc": "Strawberry puree with milk.",
-    "image": "hojicha.jpg",
+    "image": "sm.jpeg",
     "available": true
   }
 ]
