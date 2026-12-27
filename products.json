@@ -42,11 +42,11 @@
     "price": 13,
     "desc": "Classic Espresso with milk as well as with Strawberry puree.",
     "image": "se.jpeg",
-    "available": true
+    "available": false
   },
    {
     "id": 6,
-    "name": "Classic Espresso Latte",
+    "name": "Espresso Latte",
     "category": "Espresso",
     "price": 10,
     "desc": "Classic Espresso with milk.",
@@ -60,7 +60,7 @@
     "price": 10,
     "desc": "Classic espresso shot with coconut milk.",
     "image": "ce.jpeg",
-    "available": true
+    "available": false
   },
    {
     "id": 8,
@@ -87,6 +87,6 @@
     "price": 8,
     "desc": "Strawberry puree with milk.",
     "image": "sm.jpeg",
-    "available": true
+    "available": false
   }
 ]
