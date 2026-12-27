@@ -42,7 +42,7 @@
     "price": 13,
     "desc": "Classic Espresso with milk as well as with Strawberry puree.",
     "image": "se.jpeg",
-    "available": false
+    "available": true
   },
    {
     "id": 6,
@@ -82,11 +82,20 @@
   },
    {
     "id": 10,
-    "name": "Strawberry Milk",
-    "category": "Milk",
-    "price": 8,
-    "desc": "Strawberry puree with milk.",
+    "name": "Strawberry Chocolate",
+    "category": "Chocolate",
+    "price": 13,
+    "desc": "Chocolate latte with strawberry puree.",
     "image": "sm.jpeg",
-    "available": false
+    "available": true
+  },
+{
+    "id": 11,
+    "name": "Chocolate Latte",
+    "category": "Chocolate",
+    "price": 10,
+    "desc": "Chocolate with milk.",
+    "image": "sm.jpeg",
+    "available": true
   }
 ]
