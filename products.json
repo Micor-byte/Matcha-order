@@ -86,7 +86,7 @@
     "category": "Chocolate",
     "price": 13,
     "desc": "Chocolate latte with strawberry puree.",
-    "image": "sm.jpeg",
+    "image": "scl.jpeg",
     "available": true
   },
 {
@@ -95,7 +95,7 @@
     "category": "Chocolate",
     "price": 10,
     "desc": "Chocolate with milk.",
-    "image": "sm.jpeg",
+    "image": "cl.jpeg",
     "available": true
   }
 ]
